@@ -2,9 +2,9 @@
 
 Mechanical engineering student at Queen's University, interested in robotics, aerospace and nuclear.
 
-- 🚀 Propulsion, Queen's Rocket Engineering Team
-- 🏎️ Powertrain, Queen's Formula SAE
-- 🤖 Building a 6-DoF robot arm, a 360° tracking camera and a cart-pole rail
+-  Propulsion, Queen's Rocket Engineering Team
+   Powertrain, Queen's Formula SAE
+-  Building a 6-DoF robot arm, a 360° tracking camera and a cart-pole rail
 
 **Tools:** SolidWorks, Fusion 360, FEA, Python, C/C++, MATLAB, Arduino/ESP32
 
